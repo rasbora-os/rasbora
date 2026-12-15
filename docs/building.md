@@ -1,13 +1,13 @@
-# Building Cutefish from Source
+# Building Rasbora from Source
 
-How to build the Cutefish desktop from source and install it on an existing
+How to build the Rasbora desktop from source and install it on an existing
 Linux distribution.
 
-This guide is written for people trying Cutefish early and for AI coding
+This guide is written for people trying Rasbora early and for AI coding
 agents doing the build for them. Commands are complete and run in order;
 an agent can follow them step by step.
 
-Cutefish is developed and tested on Debian 13 (trixie). Other distributions
+Rasbora is developed and tested on Debian 13 (trixie). Other distributions
 work if they ship the library versions listed under
 [Requirements](#requirements); the package names below are Debian's, and
 [Other distributions](#other-distributions) explains how to find the
@@ -17,27 +17,27 @@ equivalents.
 
 | Repository | Need | What it is |
 |---|---|---|
-| [cutefish-toolkit](https://github.com/cutefishos/cutefish-toolkit) | Required | UI toolkit every component is built on |
-| [cutefish-framework](https://github.com/cutefishos/cutefish-framework) | Required | Clients of system services, file operations, PDF documents |
-| [cutefish-core](https://github.com/cutefishos/cutefish-core) | Required | Session, system services, polkit agent, screen recorder |
-| [cutefish-compositor](https://github.com/cutefishos/cutefish-compositor) | Required | Wayland compositor, window manager, menu bar, dock, launcher, lock screen |
-| [filemanager](https://github.com/cutefishos/filemanager) | Required | File manager; also draws the desktop and its icons |
-| [icons](https://github.com/cutefishos/icons) | Required | Default icon theme |
-| [wallpapers](https://github.com/cutefishos/wallpapers) | Required | Default wallpaper |
-| [settings](https://github.com/cutefishos/settings) | Recommended | System Settings |
-| [terminal](https://github.com/cutefishos/terminal) | Recommended | Terminal |
-| [xdg-desktop-portal-cutefish](https://github.com/cutefishos/xdg-desktop-portal-cutefish) | Recommended | File chooser, screen sharing and settings for sandboxed and browser apps |
-| [cutefish-dm](https://github.com/cutefishos/cutefish-dm) | Optional | Login screen; skip it if you keep SDDM, GDM or LightDM |
-| [qt-plugins](https://github.com/cutefishos/qt-plugins) | Optional | Qt 6 apps follow dark mode, system fonts and icons, open the Cutefish file chooser, and scroll like Cutefish apps |
-| [text-editor](https://github.com/cutefishos/text-editor) | Optional | Text editor |
-| [video-player](https://github.com/cutefishos/video-player) | Optional | Video player |
-| [calendar](https://github.com/cutefishos/calendar) | Optional | Calendar |
-| [calculator](https://github.com/cutefishos/calculator) | Optional | Calculator |
-| [clock](https://github.com/cutefishos/clock) | Optional | World clock, alarms, stopwatch and timers |
-| [disk-utility](https://github.com/cutefishos/disk-utility) | Optional | Disks, partitions, volumes and disk images |
-| [preview](https://github.com/cutefishos/preview) | Optional | Image and PDF viewer |
-| [system-monitor](https://github.com/cutefishos/system-monitor) | Optional | System monitor |
-| [cutefish-computer-use](https://github.com/cutefishos/cutefish-computer-use) | Optional | MCP server that lets agents such as Claude Code and Codex see and use the desktop, with your permission |
+| [cutefish-toolkit](https://github.com/chengzhi23/cutefish-toolkit) | Required | UI toolkit every component is built on |
+| [cutefish-framework](https://github.com/chengzhi23/cutefish-framework) | Required | Clients of system services, file operations, PDF documents |
+| [cutefish-core](https://github.com/chengzhi23/cutefish-core) | Required | Session, system services, polkit agent, screen recorder |
+| [cutefish-compositor](https://github.com/chengzhi23/cutefish-compositor) | Required | Wayland compositor, window manager, menu bar, dock, launcher, lock screen |
+| [filemanager](https://github.com/chengzhi23/filemanager) | Required | File manager; also draws the desktop and its icons |
+| [icons](https://github.com/chengzhi23/icons) | Required | Default icon theme |
+| [wallpapers](https://github.com/chengzhi23/wallpapers) | Required | Default wallpaper |
+| [settings](https://github.com/chengzhi23/settings) | Recommended | System Settings |
+| [terminal](https://github.com/chengzhi23/terminal) | Recommended | Terminal |
+| [xdg-desktop-portal-cutefish](https://github.com/chengzhi23/xdg-desktop-portal-cutefish) | Recommended | File chooser, screen sharing and settings for sandboxed and browser apps |
+| [cutefish-dm](https://github.com/chengzhi23/cutefish-dm) | Optional | Login screen; skip it if you keep SDDM, GDM or LightDM |
+| [qt-plugins](https://github.com/chengzhi23/qt-plugins) | Optional | Qt 6 apps follow dark mode, system fonts and icons, open the Rasbora file chooser, and scroll like Rasbora apps |
+| [text-editor](https://github.com/chengzhi23/text-editor) | Optional | Text editor |
+| [video-player](https://github.com/chengzhi23/video-player) | Optional | Video player |
+| [calendar](https://github.com/chengzhi23/calendar) | Optional | Calendar |
+| [calculator](https://github.com/chengzhi23/calculator) | Optional | Calculator |
+| [clock](https://github.com/chengzhi23/clock) | Optional | World clock, alarms, stopwatch and timers |
+| [disk-utility](https://github.com/chengzhi23/disk-utility) | Optional | Disks, partitions, volumes and disk images |
+| [preview](https://github.com/chengzhi23/preview) | Optional | Image and PDF viewer |
+| [system-monitor](https://github.com/chengzhi23/system-monitor) | Optional | System monitor |
+| [cutefish-computer-use](https://github.com/chengzhi23/cutefish-computer-use) | Optional | MCP server that lets agents such as Claude Code and Codex see and use the desktop, with your permission |
 
 Without the recommended components the desktop runs, but the Settings and
 Terminal icons pinned to the dock open nothing.
@@ -111,13 +111,13 @@ directories out of its own status. Leave out the optional components you do
 not want.
 
 ```shell
-git clone https://github.com/cutefishos/cutefish.git ~/cutefish
+git clone https://github.com/chengzhi23/cutefish.git ~/cutefish
 cd ~/cutefish
 for repo in cutefish-toolkit cutefish-framework cutefish-core cutefish-compositor \
     filemanager icons wallpapers settings terminal xdg-desktop-portal-cutefish \
     cutefish-dm qt-plugins text-editor video-player calendar calculator clock \
     disk-utility preview system-monitor cutefish-computer-use; do
-    git clone https://github.com/cutefishos/$repo.git
+    git clone https://github.com/chengzhi23/$repo.git
 done
 ```
 
@@ -158,7 +158,7 @@ DESTDIR=~/cutefish/ghostty-vt/stage ../$zig/zig build --prefix /usr \
 ```
 
 Install only the static library, the headers and a pkg-config file of
-Cutefish's own, so nothing of it is needed at run time and a distribution's
+Rasbora's own, so nothing of it is needed at run time and a distribution's
 libghostty-vt can sit beside it:
 
 ```shell
@@ -227,7 +227,7 @@ sudo apt install accountsservice polkitd gsettings-desktop-schemas xdg-user-dirs
 ```
 
 `xwayland` runs X11 applications; `adwaita-icon-theme` provides the fallback
-cursors; `locales` lets Cutefish generate the locale of a language picked in
+cursors; `locales` lets Rasbora generate the locale of a language picked in
 Settings, so its dates and numbers follow it too. Disk Utility formats with
 `e2fsprogs`, `exfatprogs`, `dosfstools`, `ntfs-3g`, `btrfs-progs` and
 `xfsprogs`; a format whose tools are missing is offered disabled. `systemd-coredump` is recommended, so the crash dialog can show
@@ -237,7 +237,7 @@ what crashed.
 
 ### With your existing display manager
 
-Log out, choose **Cutefish (Wayland)** in the session menu of SDDM, GDM or
+Log out, choose **Rasbora (Wayland)** in the session menu of SDDM, GDM or
 LightDM, and log in. Nothing else is needed; cutefish-dm can stay
 uninstalled.
 

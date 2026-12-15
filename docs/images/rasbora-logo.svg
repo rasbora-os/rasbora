@@ -1,0 +1,21 @@
+<svg width="181" height="89" viewBox="9 -3 181 89" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="body"><path d="M58 14C84 12 118 18 132 30C136 34 138 38 138 42C138 46 136 50 132 54C118 66 84 72 58 70Z"/></clipPath>
+<mask id="mouth"><rect x="9" y="-3" width="181" height="89" fill="white"/><path d="M6 49L22 47L6 54Z" fill="black"/></mask>
+</defs>
+<g mask="url(#mouth)" fill="#FFB547">
+<path d="M44 20C32 24 22 30 15 38C9 44 9 50 15 56C22 63 32 68 44 70Z"/>
+<path d="M42 72V30C42 16 52 7 68 6L78 6L76 17L68 17C60 17 55 21 55 30V72Z"/>
+</g>
+<circle cx="29" cy="41" r="3.4" fill="#2A1B4D"/>
+<g clip-path="url(#body)" fill="#FF8A4C"><path d="M90 28H101V74H90V70C87 72 84 73 80 73C70 73 63 65 63 52C63 39 70 30 81 30C85 30 88 31 90 33ZM73 52C73 58 76 62 81 62C86 62 90 58 90 52C90 46 86 42 81 42C76 42 73 46 73 52Z" fill-rule="evenodd"/><path d="M131 34C126 28 113 28 110 35C107 43 129 43 128 54C127 64 113 66 106 59" stroke="#FF8A4C" stroke-width="10" fill="none"/></g>
+<defs>
+<clipPath id="lobeU"><path d="M-4 22V4C-4 -8 6 -16 20 -16H46C56 -16 60 -8 60 2C60 14 54 22 42 22Z"/></clipPath>
+<clipPath id="lobeL"><path d="M-4 -2H42C54 -2 60 6 60 14C60 24 54 30 44 30H22C8 30 -4 20 -4 8Z"/></clipPath>
+</defs>
+<g fill="#FF5E6C">
+<path d="M134 32C138 35 142 37 146 38V46C142 47 138 49 134 52C136 45 136 39 134 32Z"/>
+<g transform="translate(144 39) rotate(-26) translate(2 -21.5)"><g clip-path="url(#lobeU)"><path d="M0 -16V21.5H9V-16ZM4.0 10A11.5 11.5 0 1 0 27.0 10A11.5 11.5 0 1 0 4.0 10ZM11.9 10A3.6 3.6 0 1 1 19.1 10A3.6 3.6 0 1 1 11.9 10ZM28.5 10A11.5 11.5 0 1 0 51.5 10A11.5 11.5 0 1 0 28.5 10ZM36.4 10A3.6 3.6 0 1 1 43.6 10A3.6 3.6 0 1 1 36.4 10Z"/></g></g>
+<g transform="translate(144 45) rotate(26) translate(2 0)"><g clip-path="url(#lobeL)"><path d="M0 21.5V8C0 1 7 -2 18 -1V8C12 7.5 9 9 9 13V21.5ZM19.5 10A11.5 11.5 0 1 0 42.5 10A11.5 11.5 0 1 0 19.5 10ZM27.4 10A3.6 3.6 0 1 1 34.6 10A3.6 3.6 0 1 1 27.4 10ZM33.5 -1.5V21.5H42.5V-1.5Z"/></g></g>
+</g>
+</svg>
