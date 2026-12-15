@@ -39,4 +39,6 @@ reason belongs in the commit message.
 ## Documentation
 
 Public documentation lives in [`docs/`](docs/README.md).
+Read [Project Status](docs/project-status.md) first, and update it when
+work lands or a decision is made.
 Component repositories keep only a short README.
