@@ -226,9 +226,9 @@ interfaces.
 
 The menu bar with the application menus, the dock, the launchpad, Control
 Center and its status panels, notifications, the on-screen display, the
-clipboard picker, the screenshot interface, password prompts for networks and
-Bluetooth, not-responding sheets and the wallpaper are all part of the
-compositor, in `src/shell/`. There is no shell process.
+clipboard picker, quick search, the screenshot interface, password prompts
+for networks and Bluetooth, not-responding sheets and the wallpaper are all
+part of the compositor, in `src/shell/`. There is no shell process.
 
 This costs something: a crash in the shell ends the session. In return the
 shell has no IPC round trips, it animates on the exact frame the compositor
@@ -253,9 +253,10 @@ How it works:
 
 Each part of the shell is a component with its own static library, and each
 owns its D-Bus name: `org.cutefish.MenuBar`, `Dock`, `Launchpad`, `Osd`,
-`Screenshot`, `Notification`, `ClipboardHistory` and `SecretAgent`, plus the
-standard `org.freedesktop.Notifications`, the status notifier watcher and the
-application menu registrar that third-party applications use. Nothing in the
+`Screenshot`, `Notification`, `ClipboardHistory`, `QuickSearch` and
+`SecretAgent`, plus the standard `org.freedesktop.Notifications`, the status
+notifier watcher and the application menu registrar that third-party
+applications use. Nothing in the
 shell blocks the compositor's thread: D-Bus calls are asynchronous, files are
 read and written on one serial file thread, and pictures decode on the
 toolkit's thread pool.
