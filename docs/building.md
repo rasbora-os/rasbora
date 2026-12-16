@@ -79,7 +79,7 @@ sudo apt install git cmake ninja-build pkg-config clang python3 gettext curl min
     libpipewire-0.3-dev libspa-0.2-dev \
     libavcodec-dev libavformat-dev libavutil-dev libswscale-dev libva-dev \
     libxcb1-dev libxcb-composite0-dev libxcb-xfixes0-dev libxcb-shape0-dev libxcb-sync-dev \
-    libarchive-dev libfuse3-dev libmtp-dev libsmbclient-dev libssh-dev libzip-dev \
+    libarchive-dev libfuse3-dev libmtp-dev libsmbclient-dev libssh-dev libzip-dev libzstd-dev \
     libcrypt-dev libxcursor-dev libpcre2-dev gtk-update-icon-cache
 ```
 
@@ -315,7 +315,7 @@ provides each module below; on Fedora, `sudo dnf install
 | All | `wayland-client` (>= 1.23), `wayland-server`, `wayland-egl`, `wayland-scanner`, `wayland-protocols` (>= 1.39), `egl`, `glesv2`, `xkbcommon`, `libsystemd`, `fontconfig`, `freetype2`, `harfbuzz`, `icu-uc`, `icu-i18n`, `expat`, `libpng`, `libjpeg`, `zlib`, `libwebp`, `libtiff-4`, `libheif`, `libjxl`, `libjxl_threads` |
 | cutefish-framework | `libpipewire-0.3` (>= 0.3.65), `libspa-0.2`, `harfbuzz-subset`, `lcms2`, `libopenjp2`, `libhwy`, `absl_flat_hash_set`, `absl_inlined_vector`, `absl_cleanup` |
 | cutefish-core | `gbm`, `libdrm`, `libavcodec`, `libavformat`, `libavutil`, `libswscale`, `libva` |
-| cutefish-compositor | `gbm`, `libdrm`, `libinput`, `libseat`, `libudev`, `xcb`, `xcb-composite`, `xcb-xfixes`, `xcb-shape`, `xcb-sync`; the PAM library |
+| cutefish-compositor | `gbm`, `libdrm`, `libinput`, `libseat`, `libudev`, `libzstd`, `xcb`, `xcb-composite`, `xcb-xfixes`, `xcb-shape`, `xcb-sync`; the PAM library |
 | cutefish-dm | the PAM library |
 | filemanager | `libarchive`, `fuse3`, `libmtp`, `smbclient`, `libssh`, `libudev`, and the libzip headers and library |
 | settings | `xcursor`; the libcrypt library |
