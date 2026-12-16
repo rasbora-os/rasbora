@@ -105,6 +105,12 @@ Open:
 - The strings "Quick Search", "Calculator", "Application" and "Show Quick
   Search" are untranslated.
 
+## Settings
+
+Settings has no Storage page: Disk Utility covers disks and their space.
+The page reached the settings fork's `main` and was reverted on 2026-12-16,
+together with the disk size code it had moved to `src/common`.
+
 ## Building and testing
 
 [building.md](building.md) applies, with these notes from building the
