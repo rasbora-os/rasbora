@@ -4,20 +4,24 @@ Where the Rasbora fork stands, for the next person or agent session that
 picks up the work. Update it when a piece of work lands or a decision is
 made.
 
-Last updated: 2026-12-15.
+Last updated: 2026-12-16.
 
 ## The fork
 
 Rasbora is an independently maintained fork of
 [Cutefish](https://github.com/cutefishos/cutefish). Every Cutefish component
-repository is forked, as a GitHub fork that keeps its Cutefish name, under
-[github.com/chengzhi23](https://github.com/chengzhi23?tab=repositories):
-27 in all. The two organisation repositories, `cutefishos.github.io` (the
-website, which has no licence) and `.github`, are not forked.
+repository is forked, as a GitHub fork, into the
+[rasbora-os](https://github.com/rasbora-os) organization: 27 in all. A
+repository whose name said Cutefish is renamed, `cutefish` to `rasbora` and
+`cutefish-<name>` to `rasbora-<name>`, such as `rasbora-core` and
+`xdg-desktop-portal-rasbora`; the rest keep their names. The two
+organisation repositories, `cutefishos.github.io` (the website, which has
+no licence) and `.github`, are not forked.
 
 Each fork follows upstream: `origin` is `cutefishos/<repo>` and `fork` is
-`chengzhi23/<repo>`. Only this repository is cloned from the fork as
-`origin`.
+`rasbora-os/<repo>`. Only this repository is cloned from the fork as
+`origin`. Checkouts keep the Cutefish names, such as `cutefish-core`,
+because the build and packaging scripts look for them under those names.
 
 ### What is renamed, and what is not
 
@@ -33,7 +37,7 @@ Only what a user sees says Rasbora:
   translations still match
 
 Identifiers stay Cutefish, so merging upstream stays cheap: D-Bus names
-(`org.cutefish.*`), Wayland protocols, binary, package and repository names,
+(`org.cutefish.*`), Wayland protocols, binary and package names,
 `XDG_CURRENT_DESKTOP=Cutefish`, the icon theme directory and
 `os-release` `ID=cutefish`. Do not rename them unless that decision changes.
 

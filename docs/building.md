@@ -17,27 +17,27 @@ equivalents.
 
 | Repository | Need | What it is |
 |---|---|---|
-| [cutefish-toolkit](https://github.com/chengzhi23/cutefish-toolkit) | Required | UI toolkit every component is built on |
-| [cutefish-framework](https://github.com/chengzhi23/cutefish-framework) | Required | Clients of system services, file operations, PDF documents |
-| [cutefish-core](https://github.com/chengzhi23/cutefish-core) | Required | Session, system services, polkit agent, screen recorder |
-| [cutefish-compositor](https://github.com/chengzhi23/cutefish-compositor) | Required | Wayland compositor, window manager, menu bar, dock, launcher, lock screen |
-| [filemanager](https://github.com/chengzhi23/filemanager) | Required | File manager; also draws the desktop and its icons |
-| [icons](https://github.com/chengzhi23/icons) | Required | Default icon theme |
-| [wallpapers](https://github.com/chengzhi23/wallpapers) | Required | Default wallpaper |
-| [settings](https://github.com/chengzhi23/settings) | Recommended | System Settings |
-| [terminal](https://github.com/chengzhi23/terminal) | Recommended | Terminal |
-| [xdg-desktop-portal-cutefish](https://github.com/chengzhi23/xdg-desktop-portal-cutefish) | Recommended | File chooser, screen sharing and settings for sandboxed and browser apps |
-| [cutefish-dm](https://github.com/chengzhi23/cutefish-dm) | Optional | Login screen; skip it if you keep SDDM, GDM or LightDM |
-| [qt-plugins](https://github.com/chengzhi23/qt-plugins) | Optional | Qt 6 apps follow dark mode, system fonts and icons, open the Rasbora file chooser, and scroll like Rasbora apps |
-| [text-editor](https://github.com/chengzhi23/text-editor) | Optional | Text editor |
-| [video-player](https://github.com/chengzhi23/video-player) | Optional | Video player |
-| [calendar](https://github.com/chengzhi23/calendar) | Optional | Calendar |
-| [calculator](https://github.com/chengzhi23/calculator) | Optional | Calculator |
-| [clock](https://github.com/chengzhi23/clock) | Optional | World clock, alarms, stopwatch and timers |
-| [disk-utility](https://github.com/chengzhi23/disk-utility) | Optional | Disks, partitions, volumes and disk images |
-| [preview](https://github.com/chengzhi23/preview) | Optional | Image and PDF viewer |
-| [system-monitor](https://github.com/chengzhi23/system-monitor) | Optional | System monitor |
-| [cutefish-computer-use](https://github.com/chengzhi23/cutefish-computer-use) | Optional | MCP server that lets agents such as Claude Code and Codex see and use the desktop, with your permission |
+| [rasbora-toolkit](https://github.com/rasbora-os/rasbora-toolkit) | Required | UI toolkit every component is built on |
+| [rasbora-framework](https://github.com/rasbora-os/rasbora-framework) | Required | Clients of system services, file operations, PDF documents |
+| [rasbora-core](https://github.com/rasbora-os/rasbora-core) | Required | Session, system services, polkit agent, screen recorder |
+| [rasbora-compositor](https://github.com/rasbora-os/rasbora-compositor) | Required | Wayland compositor, window manager, menu bar, dock, launcher, lock screen |
+| [filemanager](https://github.com/rasbora-os/filemanager) | Required | File manager; also draws the desktop and its icons |
+| [icons](https://github.com/rasbora-os/icons) | Required | Default icon theme |
+| [wallpapers](https://github.com/rasbora-os/wallpapers) | Required | Default wallpaper |
+| [settings](https://github.com/rasbora-os/settings) | Recommended | System Settings |
+| [terminal](https://github.com/rasbora-os/terminal) | Recommended | Terminal |
+| [xdg-desktop-portal-rasbora](https://github.com/rasbora-os/xdg-desktop-portal-rasbora) | Recommended | File chooser, screen sharing and settings for sandboxed and browser apps |
+| [rasbora-dm](https://github.com/rasbora-os/rasbora-dm) | Optional | Login screen; skip it if you keep SDDM, GDM or LightDM |
+| [qt-plugins](https://github.com/rasbora-os/qt-plugins) | Optional | Qt 6 apps follow dark mode, system fonts and icons, open the Rasbora file chooser, and scroll like Rasbora apps |
+| [text-editor](https://github.com/rasbora-os/text-editor) | Optional | Text editor |
+| [video-player](https://github.com/rasbora-os/video-player) | Optional | Video player |
+| [calendar](https://github.com/rasbora-os/calendar) | Optional | Calendar |
+| [calculator](https://github.com/rasbora-os/calculator) | Optional | Calculator |
+| [clock](https://github.com/rasbora-os/clock) | Optional | World clock, alarms, stopwatch and timers |
+| [disk-utility](https://github.com/rasbora-os/disk-utility) | Optional | Disks, partitions, volumes and disk images |
+| [preview](https://github.com/rasbora-os/preview) | Optional | Image and PDF viewer |
+| [system-monitor](https://github.com/rasbora-os/system-monitor) | Optional | System monitor |
+| [rasbora-computer-use](https://github.com/rasbora-os/rasbora-computer-use) | Optional | MCP server that lets agents such as Claude Code and Codex see and use the desktop, with your permission |
 
 Without the recommended components the desktop runs, but the Settings and
 Terminal icons pinned to the dock open nothing.
@@ -110,14 +110,18 @@ anywhere in the tree, and its `.gitignore` keeps the components and build
 directories out of its own status. Leave out the optional components you do
 not want.
 
+The checkouts keep the Cutefish names of the packages they build, such as
+`cutefish-core` for `rasbora-core`, because the build steps below and the
+packaging scripts look for them under those names.
+
 ```shell
-git clone https://github.com/chengzhi23/cutefish.git ~/cutefish
-cd ~/cutefish
-for repo in cutefish-toolkit cutefish-framework cutefish-core cutefish-compositor \
-    filemanager icons wallpapers settings terminal xdg-desktop-portal-cutefish \
-    cutefish-dm qt-plugins text-editor video-player calendar calculator clock \
-    disk-utility preview system-monitor cutefish-computer-use; do
-    git clone https://github.com/chengzhi23/$repo.git
+git clone https://github.com/rasbora-os/rasbora.git ~/rasbora
+cd ~/rasbora
+for repo in rasbora-toolkit rasbora-framework rasbora-core rasbora-compositor \
+    filemanager icons wallpapers settings terminal xdg-desktop-portal-rasbora \
+    rasbora-dm qt-plugins text-editor video-player calendar calculator clock \
+    disk-utility preview system-monitor rasbora-computer-use; do
+    git clone https://github.com/rasbora-os/$repo.git "${repo/rasbora/cutefish}"
 done
 ```
 
@@ -138,7 +142,7 @@ against their publishers' minisign keys. Skip this if you leave out
 terminal.
 
 ```shell
-mkdir -p ~/cutefish/ghostty-vt && cd ~/cutefish/ghostty-vt
+mkdir -p ~/rasbora/ghostty-vt && cd ~/rasbora/ghostty-vt
 zig=zig-$(uname -m)-linux-0.17.1
 curl -fsSLO https://ziglang.org/download/0.17.1/$zig.tar.xz
 curl -fsSLO https://ziglang.org/download/0.17.1/$zig.tar.xz.minisig
@@ -152,7 +156,7 @@ for f in libghostty-vt-1.0.1.tar.gz libghostty-vt-1.0.1-deps.tar.gz; do
     tar -xzf $f
 done
 cd libghostty-vt-1.0.1
-DESTDIR=~/cutefish/ghostty-vt/stage ../$zig/zig build --prefix /usr \
+DESTDIR=~/rasbora/ghostty-vt/stage ../$zig/zig build --prefix /usr \
     --prefix-lib-dir lib/cutefish-ghostty-vt --prefix-include-dir include/cutefish-ghostty-vt \
     --system ../libghostty-vt-1.0.1-deps -Doptimize=ReleaseFast
 ```
@@ -162,7 +166,7 @@ Rasbora's own, so nothing of it is needed at run time and a distribution's
 libghostty-vt can sit beside it:
 
 ```shell
-cd ~/cutefish/ghostty-vt/stage/usr
+cd ~/rasbora/ghostty-vt/stage/usr
 sudo install -Dm644 -t /usr/lib/cutefish-ghostty-vt lib/cutefish-ghostty-vt/libghostty-vt.a
 sudo cp -r include/cutefish-ghostty-vt /usr/include/
 sudo install -d /usr/share/pkgconfig
@@ -186,7 +190,7 @@ configured, because later projects find earlier ones through their
 installed CMake packages.
 
 ```shell
-cd ~/cutefish
+cd ~/rasbora
 for repo in cutefish-toolkit cutefish-framework qt-plugins icons cutefish-core \
     cutefish-dm filemanager terminal xdg-desktop-portal-cutefish settings \
     system-monitor text-editor video-player calendar calculator clock disk-utility \
@@ -205,7 +209,7 @@ run it again. cutefish-toolkit takes the longest, since it builds Skia.
 cutefish-computer-use is built with Cargo instead:
 
 ```shell
-cd ~/cutefish/cutefish-computer-use
+cd ~/rasbora/cutefish-computer-use
 cargo build --release
 sudo install target/release/cutefish-computer-use /usr/bin/
 ```
@@ -268,7 +272,7 @@ revisions changed, and run the loop in step 3 again, along with the Cargo build 
 cutefish-computer-use if you have it:
 
 ```shell
-cd ~/cutefish
+cd ~/rasbora
 git pull --ff-only
 for repo in */; do [ -d "$repo/.git" ] && git -C "$repo" pull --ff-only; done
 cutefish-toolkit/scripts/fetch-skia.sh
@@ -286,7 +290,7 @@ a new filemanager build takes effect at the next login.
 Each build directory records what it installed:
 
 ```shell
-cd ~/cutefish
+cd ~/rasbora
 for manifest in build/*/install_manifest.txt; do
     xargs -d '\n' sudo rm -f -- < "$manifest"
 done

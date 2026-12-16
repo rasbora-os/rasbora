@@ -8,9 +8,9 @@ Rasbora is an independently maintained fork of [Cutefish](https://github.com/cut
 
 ## Highlights
 
-- **Wayland compositor and shell** — `cutefish-compositor` handles window management, effects and animations, and draws the menu bar, Dock, launcher and lock screen directly. `cutefish-dm` manages login and starts the session.
-- **Native C++ and Skia toolkit** — `cutefish-toolkit` is a lightweight native UI toolkit shared by the desktop and every built-in app: Files, Settings, Terminal, Text Editor, Preview, Video Player, Calendar, Calculator, Clock, Disk Utility and System Monitor.
-- **Compositor-level agent control** — With [`cutefish-computer-use`](https://github.com/chengzhi23/cutefish-computer-use), MCP-compatible agents such as Claude Code and Codex can see the screen, click and type through the compositor itself. Rasbora asks permission first, keeps a Stop button in the menu bar while an agent is active, and pauses the moment you touch the pointer or keyboard.
+- **Wayland compositor and shell** — `rasbora-compositor` handles window management, effects and animations, and draws the menu bar, Dock, launcher and lock screen directly. `rasbora-dm` manages login and starts the session.
+- **Native C++ and Skia toolkit** — `rasbora-toolkit` is a lightweight native UI toolkit shared by the desktop and every built-in app: Files, Settings, Terminal, Text Editor, Preview, Video Player, Calendar, Calculator, Clock, Disk Utility and System Monitor.
+- **Compositor-level agent control** — With [`rasbora-computer-use`](https://github.com/rasbora-os/rasbora-computer-use), MCP-compatible agents such as Claude Code and Codex can see the screen, click and type through the compositor itself. Rasbora asks permission first, keeps a Stop button in the menu bar while an agent is active, and pauses the moment you touch the pointer or keyboard.
 
 ## Getting Rasbora
 
@@ -22,7 +22,7 @@ The documentation lives in [`docs/`](docs/README.md).
 
 ## Feedback & Contributing
 
-- **Source code**: The Rasbora repositories are forks of the Cutefish ones under [github.com/chengzhi23](https://github.com/chengzhi23?tab=repositories); each keeps its Cutefish name.
+- **Source code**: The Rasbora repositories are forks of the Cutefish ones in the [rasbora-os](https://github.com/rasbora-os) organization.
 - **Issues & feedback**: Open an issue in this repository for general questions, feedback or cross-component bugs, or in the specific component repository.
 - **Translations**: See [docs/translating.md](docs/translating.md).
 

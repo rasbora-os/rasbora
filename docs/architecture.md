@@ -37,9 +37,9 @@ Exo, Ash, Ozone, Viz and `views` code, reimplemented for this desktop.
 
 ## Repositories
 
-Each component is a repository under
-[github.com/cutefishos](https://github.com/cutefishos). Everything installs
-into `/usr`; [Building Cutefish from Source](building.md) builds the
+Each component is a repository in the
+[rasbora-os](https://github.com/rasbora-os) organization. Everything installs
+into `/usr`; [Building Rasbora from Source](building.md) builds the
 desktop's repositories in order.
 
 ![Which repositories build on cutefish-framework and cutefish-toolkit, and which stand alone](images/architecture/repositories.svg)
