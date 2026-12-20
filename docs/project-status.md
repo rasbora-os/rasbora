@@ -141,6 +141,20 @@ Settings has no Storage page: Disk Utility covers disks and their space.
 The page reached the settings fork's `main` and was reverted on 2026-12-16,
 together with the disk size code it had moved to `src/common`.
 
+## Automatic Brightness
+
+The brightness service in cutefish-core sets the screen's brightness from
+the ambient light sensor, read in lux through iio-sensor-proxy. It follows
+Windows 11's default bucketed response: nine overlapping lux ranges at 10,
+25, 40, 55, 70, 85 and 100%, and two outdoor buckets that Windows boosts
+past 100% and Rasbora shows at full brightness. The brightness moves only
+once the light leaves the current bucket's range, so it stays steady near a
+boundary. A change the user makes while it runs moves every level by the
+same offset, up to 50 points either way, and the offset is kept. Changes
+fade over 1.5 seconds, and nothing is set while the display is dimmed for
+idleness. The linux-surface kernel adds nothing here: the Surface Laptop 4's
+sensor uses the stock `apds9960` driver.
+
 ## Building and testing
 
 [building.md](building.md) applies, with these notes from building the
