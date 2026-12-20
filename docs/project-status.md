@@ -105,6 +105,36 @@ Open:
 - The strings "Quick Search", "Calculator", "Application" and "Show Quick
   Search" are untranslated.
 
+## Desktop Widgets
+
+Widgets on the desktop, as on macOS: a clock, a calendar, battery levels, a
+system monitor and photos, in small, medium and (for the monitor and photos)
+large sizes. They sit on a grid over the desktop's icons and under every
+window, are dragged to another cell at any time, and are added and removed
+in an edit mode that "Edit Widgets…" opens, in the desktop's and each
+widget's context menu. It is in `main` of cutefish-compositor (the `Widget`
+window role and stacking layer, and `src/shell/widgets` with its
+`org.cutefish.Widgets` service) and of filemanager (the desktop menu item).
+
+Decisions:
+
+- Each widget is a compositor window of its own role, in a stacking layer
+  between the desktop and normal windows. It is never focused or activated,
+  and shows on every desk.
+- The layout is kept in the `widgets` preferences file, one group per
+  widget with its kind, size, output and cell.
+- The medium calendar shows the month beside the date instead of events:
+  the shell has no calendar event source.
+- The Photos widget shows a picture from the Pictures folder, or from a
+  folder chosen in its context menu through the file manager's chooser,
+  changing every 15 minutes. All Photos widgets share the folder.
+
+Open:
+
+- The Files desktop does not keep its icons out of the widgets' cells, so a
+  widget may cover icons.
+- The widget names and the gallery's strings are untranslated.
+
 ## Settings
 
 Settings has no Storage page: Disk Utility covers disks and their space.
